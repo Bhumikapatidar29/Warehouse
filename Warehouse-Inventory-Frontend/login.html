@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Warehouse Login</title>
+
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/login.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<i class="fas fa-warehouse"></i>
+
+Warehouse Tracker
+
+</div>
+
+<a href="index.html" class="back-btn">
+
+<i class="fas fa-arrow-left"></i>
+
+Back
+
+</a>
+
+</nav>
+
+<section class="login-section">
+
+<div class="login-left">
+
+<span class="tag">
+
+Inventory Management System
+
+</span>
+
+<h1>
+
+Welcome Back
+
+</h1>
+
+<p>
+
+Login to securely manage inventory, suppliers, purchases, sales and reports.
+
+</p>
+
+<div class="features">
+
+<div><i class="fas fa-check-circle"></i> Inventory Tracking</div>
+
+<div><i class="fas fa-check-circle"></i> Supplier Management</div>
+
+<div><i class="fas fa-check-circle"></i> Purchase & Sales</div>
+
+<div><i class="fas fa-check-circle"></i> Reports Dashboard</div>
+
+</div>
+
+</div>
+
+<div class="login-card">
+
+<h2>
+
+Sign In
+
+</h2>
+
+<p class="subtitle">
+
+Access your dashboard
+
+</p>
+
+<div id="messageBox"></div>
+
+<form id="loginForm">
+
+<div class="input-box">
+
+<label>Email Address</label>
+
+<input
+type="email"
+id="email"
+placeholder="Enter your email"
+autocomplete="email"
+required>
+
+<small id="emailError" class="error"></small>
+
+</div>
+
+<div class="input-box">
+
+<label>Password</label>
+
+<div class="password-field">
+
+<input
+type="password"
+id="password"
+placeholder="Enter your password"
+autocomplete="current-password"
+required>
+
+<i class="fa-solid fa-eye" id="togglePassword"></i>
+
+</div>
+
+<small id="passwordError" class="error"></small>
+
+</div>
+
+<div class="options">
+
+<label>
+
+<input type="checkbox" id="rememberMe">
+
+Remember Me
+
+</label>
+
+<a href="#">
+
+Forgot Password?
+
+</a>
+
+</div>
+<button
+type="submit"
+class="login-btn"
+id="loginBtn">
+
+Sign In
+
+</button>
+
+</form>
+
+<div class="divider">
+
+<span>
+
+OR
+
+</span>
+
+</div>
+
+<div class="register-link">
+
+<span>
+
+Don't have an account?
+
+</span>
+
+<a href="register.html">
+
+Create Account
+
+</a>
+
+</div>
+
+<p class="copyright">
+
+© 2026 Warehouse Inventory Tracker
+
+</p>
+
+</div>
+
+</section>
+
+<script src="js/login.js"></script>
+
+</body>
+
+</html>

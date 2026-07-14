@@ -1,0 +1,5 @@
+package com.warehouse.warehousemanagement.service;
+
+public class PurchaseService {
+
+}

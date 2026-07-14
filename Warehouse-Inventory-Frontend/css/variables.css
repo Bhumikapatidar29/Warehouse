@@ -1,0 +1,45 @@
+:root{
+
+    /* Primary Colors */
+
+    --primary:#2563EB;
+    --primary-dark:#1D4ED8;
+
+    /* Background */
+
+    --background:#F8FAFC;
+
+    /* Sidebar */
+
+    --sidebar:#0F172A;
+
+    /* Card */
+
+    --card:#FFFFFF;
+
+    /* Text */
+
+    --text:#1E293B;
+
+    --text-light:#64748B;
+
+    /* Status */
+
+    --success:#22C55E;
+    --danger:#EF4444;
+    --warning:#F59E0B;
+
+    /* Border */
+
+    --border:#E2E8F0;
+
+    /* Shadow */
+
+    --shadow:
+        0px 10px 30px rgba(15,23,42,.08);
+
+    /* Radius */
+
+    --radius:16px;
+
+}

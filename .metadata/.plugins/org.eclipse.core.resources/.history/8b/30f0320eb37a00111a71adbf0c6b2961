@@ -1,0 +1,17 @@
+package com.warehouse.warehousemanagement.dto;
+
+import java.time.LocalDate;
+
+public class PurchaseRequest {
+
+    private Long productId;
+    private Long supplierId;
+    private Integer quantity;
+    private Double purchasePrice;
+    private LocalDate purchaseDate;
+
+    public PurchaseRequest() {
+    }
+
+    // Getters & Setters
+}

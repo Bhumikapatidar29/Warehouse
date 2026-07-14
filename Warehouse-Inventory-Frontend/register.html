@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Create Account | Warehouse Inventory Tracker</title>
+
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/register.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<i class="fas fa-warehouse"></i>
+
+Warehouse Tracker
+
+</div>
+
+<a href="index.html" class="back-btn">
+
+<i class="fas fa-arrow-left"></i>
+
+Back
+
+</a>
+
+</nav>
+
+<section class="register-section">
+
+<div class="register-left">
+
+<span class="tag">
+
+Enterprise Warehouse Solution
+
+</span>
+
+<h1>
+
+Create Your Account
+
+</h1>
+
+<p>
+
+Register to securely access inventory management,
+supplier records, purchases, sales and reporting dashboard.
+
+</p>
+
+<div class="features">
+
+<div>
+
+<i class="fas fa-boxes"></i>
+
+Inventory Tracking
+
+</div>
+
+<div>
+
+<i class="fas fa-truck"></i>
+
+Supplier Management
+
+</div>
+
+<div>
+
+<i class="fas fa-chart-line"></i>
+
+Sales & Purchase
+
+</div>
+
+<div>
+
+<i class="fas fa-chart-pie"></i>
+
+Business Reports
+
+</div>
+
+</div>
+
+</div>
+
+<div class="register-card">
+
+<h2>Create Account</h2>
+
+<p class="subtitle">
+
+Complete the details below to continue.
+
+</p>
+
+<div id="messageBox"></div>
+
+<form id="registerForm">
+
+<div class="input-box">
+
+<label>
+
+Full Name
+
+</label>
+
+<input
+type="text"
+id="name"
+placeholder="Enter your full name"
+maxlength="50"
+required>
+
+<small
+id="nameError"
+class="error">
+
+</small>
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+Email Address
+
+</label>
+
+<input
+type="email"
+id="email"
+placeholder="Enter your email"
+required>
+
+<small
+id="emailError"
+class="error">
+
+</small>
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+Phone Number
+
+</label>
+
+<input
+type="tel"
+id="phone"
+placeholder="9876543210"
+maxlength="10"
+required>
+
+<small
+id="phoneError"
+class="error">
+
+</small>
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+Password
+
+</label>
+
+<input
+type="password"
+id="password"
+placeholder="Create Password"
+required>
+
+<small
+id="passwordError"
+class="error">
+
+</small>
+
+</div>
+
+<div class="input-box">
+
+<label>
+
+Confirm Password
+
+</label>
+
+<input
+type="password"
+id="confirmPassword"
+placeholder="Confirm Password"
+required>
+
+<small
+id="confirmPasswordError"
+class="error">
+
+</small>
+
+</div>
+<div class="input-box">
+
+<label>
+
+Select Role
+
+</label>
+
+<select id="role">
+
+<option value="WAREHOUSE_STAFF">
+
+Employee
+
+</option>
+
+<option value="WAREHOUSE_MANAGER">
+
+Manager
+
+</option>
+
+</select>
+
+</div>
+
+<div
+class="input-box"
+id="managerBox"
+style="display:none;">
+
+<label>
+
+Manager Access Code
+
+</label>
+
+<input
+type="password"
+id="managerCode"
+placeholder="Enter Manager Access Code">
+
+<small
+id="managerError"
+class="error">
+
+</small>
+
+</div>
+
+<button
+type="submit"
+class="login-btn"
+id="registerBtn">
+
+Create Account
+
+</button>
+
+</form>
+
+<div class="divider">
+
+<span>
+
+OR
+
+</span>
+
+</div>
+
+<div class="register-link">
+
+Already have an account?
+
+<a href="login.html">
+
+Sign In
+
+</a>
+
+</div>
+
+<p class="copyright">
+
+© 2026 Warehouse Inventory Tracker
+
+</p>
+
+</div>
+
+</section>
+
+<script src="js/register.js"></script>
+
+</body>
+
+</html>
