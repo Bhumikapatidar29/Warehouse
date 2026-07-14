@@ -1,5 +1,0 @@
-package com.warehouse.warehousemanagement.exception;
-
-public class ErrorResponse {
-
-}
